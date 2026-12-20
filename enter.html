@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Submit your entry for the 2027 March Madness pool.">
+  <title>Submit Picks | March Madness Pool</title>
+  <link rel="stylesheet" href="/entry.css">
+  <script type="module" src="/entry.mjs"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-links"><span class="brand">March Madness Pool</span></div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="season">2027 MARCH MADNESS</p>
+      <h1>Submit your picks</h1>
+      <p>Pick one winner per game. Your playoff picks fill in the next round. Review your entry before sending it to the organizer.</p>
+    </section>
+    <noscript><p>Enable JavaScript to fill in and submit your picks.</p></noscript>
+    <p id="loading" role="status">Loading the matchups…</p>
+    <section id="draft-choice" class="entry-name" aria-labelledby="draft-title" hidden>
+      <h2 id="draft-title">Continue a saved draft?</h2>
+      <p id="draft-detail"></p>
+      <div class="buttons">
+        <button type="button" class="secondary" id="new-entry">Start a new entry</button>
+        <button type="button" id="resume-draft">Resume draft</button>
+      </div>
+    </section>
+    <form id="entry-form" autocomplete="off" hidden>
+      <div class="entry-name">
+        <label for="name">Your name</label>
+        <input id="name" name="name" maxlength="60" required>
+      </div>
+      <div class="section-title">
+        <h2>Game picks</h2>
+        <p>Kickoff times are Eastern<span id="record-date"></span></p>
+      </div>
+      <div id="favorite-guide" class="favorite-guide" hidden>
+        <p class="favorite-key">
+          <span data-favorite="slight">Slight favorite</span>
+          <span data-favorite="heavy">Heavy favorite</span>
+          <span data-favorite="overwhelming">Overwhelming favorite</span>
+        </p>
+        <p class="favorite-sources">
+          <span id="market-source">Market spreads as of <span id="market-as-of"></span></span>
+          <span id="projection-source">ESPN FPI for projected matchups</span>
+        </p>
+      </div>
+      <div id="matchups"></div>
+      <div class="actions">
+        <div>
+          <p id="progress" aria-live="polite"></p>
+          <p id="form-message" role="status" class="message"></p>
+        </div>
+        <button type="submit">Review entry</button>
+      </div>
+    </form>
+    <section id="submission-confirmation" class="submission-confirmation" hidden tabindex="-1">
+      <h2>Entry submitted</h2>
+      <p id="submission-detail"></p>
+      <p>Bowl Guru will send you the link to the scoreboard after you submit the form.</p>
+      <a href="/enter">Start another entry</a>
+    </section>
+  </main>
+  <dialog id="review" aria-labelledby="review-title">
+    <div class="review-content">
+      <h2 id="review-title">Review your entry</h2>
+      <p id="review-summary"></p>
+      <ol id="review-picks" class="review-picks"></ol>
+    </div>
+    <div class="review-actions">
+      <p id="review-message" role="status" class="message"></p>
+      <div class="buttons">
+        <button type="button" class="secondary" id="edit">Edit picks</button>
+        <button type="button" id="submit">Submit picks</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

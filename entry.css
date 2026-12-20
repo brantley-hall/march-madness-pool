@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  --bg: #eef0f2;
+  --line: #d1d7df;
+  --text: #192333;
+  --muted: #4c5b6d;
+  --accent: #972a3a;
+  --playoff: #eaf2fb;
+  --selected: #e8eff9;
+  --selection-ring: #275687;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.5 system-ui, sans-serif; }
+a { color: var(--accent); font-weight: 700; text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid #275687; outline-offset: 3px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.04; letter-spacing: -.05em; }
+h2 { font-size: 1.35rem; letter-spacing: -.025em; }
+.wrap { width: min(100% - 2rem, 53rem); margin-inline: auto; }
+.top { background: #f8f9fb; border-bottom: 1px solid var(--line); }
+.top-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; padding-block: .85rem; }
+.brand { color: var(--text); text-decoration: none; font-weight: 900; }
+main { padding-bottom: 2rem; }
+.intro { padding-block: clamp(1.3rem, 4vw, 2.4rem) 1.2rem; }
+.intro > p:last-child { color: var(--muted); max-width: 58ch; margin-top: .65rem; }
+.season { letter-spacing: .12em; font-size: .8rem; color: var(--accent); font-weight: 850; margin-bottom: .35rem; }
+.entry-name, .submission-confirmation {
+  display: grid;
+  gap: .55rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  padding: 1rem;
+}
+.entry-name label { font-weight: 750; }
+input[name="name"] {
+  width: min(100%, 24rem);
+  padding: .55rem .7rem;
+  font: inherit;
+  border: 1px solid #aeb8c5;
+  border-radius: .35rem;
+}
+.section-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .9rem; margin-block: 1.2rem .6rem; }
+.section-title p, .game-info, .received { color: var(--muted); font-size: .875rem; }
+.favorite-guide { display: grid; gap: .45rem; margin-bottom: .8rem; }
+.favorite-key { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .55rem; }
+.favorite-key span { padding: .15rem .55rem; border: 1px solid var(--favorite-border); border-radius: .35rem; }
+.favorite-key span, .favorite-label { font-size: .5rem; font-weight: 800; }
+.favorite-sources { display: flex; flex-wrap: wrap; gap: .15rem .8rem; font-size: .825rem; color: var(--muted); }
+[data-favorite="slight"] { --favorite-bg: #e9f7ed; --favorite-border: #87bba0; --favorite-text: #134c32; }
+[data-favorite="heavy"] { --favorite-bg: #b8e4c8; --favorite-border: #599c74; --favorite-text: #103e29; }
+[data-favorite="overwhelming"] { --favorite-bg: #227248; --favorite-border: #1c603d; --favorite-text: #fff; }
+.favorite-key span[data-favorite], .team[data-favorite] {
+  background: var(--favorite-bg);
+  border-color: var(--favorite-border);
+  color: var(--favorite-text);
+}
+#matchups { display: grid; gap: .6rem; }
+.game { min-inline-size: 0; margin: 0; padding: .75rem .85rem; border: 1px solid var(--line); border-radius: .65rem; background: #fff; scroll-margin: 1rem 0 7rem; }
+.game.playoff { background: var(--playoff); }
+.game legend {
+  float: left;
+  box-sizing: border-box;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  padding: 0;
+  margin-bottom: .2rem;
+  font-weight: 780;
+  line-height: 1.24;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.game-info { clear: both; margin-bottom: .45rem; }
+.teams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.team { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; min-inline-size: 0; min-height: 2.8rem; padding: .55rem; border: 1px solid #aeb8c5; border-radius: .4rem; background: #fff; font-weight: 700; cursor: pointer; }
+.team:has(:checked) { outline: 2px solid var(--selection-ring); outline-offset: 1px; }
+.team:not([data-favorite]):has(:checked) { background: var(--selected); }
+.team:has(:disabled) { color: var(--muted); opacity: .8; cursor: default; }
+.team input { margin: 0; inline-size: 1rem; block-size: 1rem; flex: none; accent-color: var(--selection-ring); }
+.team-name { min-inline-size: 0; overflow-wrap: anywhere; }
+.team-record { font-size: .8125rem; font-weight: 650; white-space: nowrap; }
+.favorite-label { margin-inline-start: auto; }
+.actions, .review-actions { padding: .75rem; background: #f8f9fb; border: 1px solid var(--line); border-radius: .55rem; }
+.actions { position: sticky; z-index: 1; bottom: .5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-top: .75rem; box-shadow: 0 4px 14px #19233322; }
+#progress { font-weight: 800; }
+.message { font-size: .9rem; color: var(--accent); }
+button { min-height: 2.65rem; padding: .55rem .85rem; border: 1px solid var(--accent); border-radius: .4rem; background: var(--accent); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
+button.secondary { background: #fff; color: var(--accent); }
+button:disabled { opacity: .7; cursor: wait; }
+dialog { width: min(100% - 1.2rem, 40rem); max-height: 90dvh; padding: 0; border: 1px solid var(--line); border-radius: .7rem; color: var(--text); }
+dialog::backdrop { background: #192333a0; }
+.review-content { padding: 1rem 1rem 0; }
+.review-picks { margin: .85rem 0 0; padding: 0; list-style: none; }
+.review-picks li { display: flex; justify-content: space-between; gap: 1rem; padding-block: .38rem; border-top: 1px solid var(--line); }
+.review-picks li strong { text-align: right; }
+.review-actions { position: sticky; bottom: 0; border-radius: 0; }
+.buttons { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: .5rem; }
+.submission-confirmation { margin-top: .5rem; }
+.submissions { display: grid; gap: .7rem; margin-top: 1rem; }
+.submissions details { background: #fff; border: 1px solid var(--line); border-radius: .55rem; padding: .7rem .85rem; }
+.submissions .pending-entry { background: #edf8ee; border-color: #6c9d77; }
+.pending-label { display: inline-block; margin-inline-start: .4rem; color: #215a32; font-size: .875rem; }
+.submissions summary { cursor: pointer; font-weight: 750; }
+.submissions ol { margin-bottom: 0; }
+@media (max-width: 32rem) {
+  .teams { grid-template-columns: 1fr; }
+  .review-picks li { gap: .5rem; }
+}

@@ -1,0 +1,47 @@
+{
+  "asOf": "March 2027",
+  "favoriteCheck": {
+    "asOf": "March 2027",
+    "games": {
+      "First Round - Game 1": "Team A",
+      "First Round - Game 2": "Team C",
+      "First Round - Game 3": "Team E",
+      "First Round - Game 4": "Team G",
+      "First Round - Game 5": "Team I"
+    }
+  },
+  "games": {
+    "First Round - Game 1": ["Team A", "Team B", 5.5],
+    "First Round - Game 2": ["Team C", "Team D", 4.5],
+    "First Round - Game 3": ["Team E", "Team F", 3.5],
+    "First Round - Game 4": ["Team G", "Team H", 2.5],
+    "First Round - Game 5": ["Team I", "Team J", 1.5],
+    "First Round - Game 6": ["Team K", "Team L", 1.0],
+    "First Round - Game 7": ["Team M", "Team N", 0.5],
+    "First Round - Game 8": ["Team O", "Team P", 0.0],
+    "First Round - Game 9": ["Team Q", "Team R", -0.5],
+    "First Round - Game 10": ["Team S", "Team T", -1.0],
+    "First Round - Game 11": ["Team U", "Team V", -1.5],
+    "First Round - Game 12": ["Team W", "Team X", -2.0],
+    "First Round - Game 13": ["Team Y", "Team Z", -2.5],
+    "First Round - Game 14": ["Team AA", "Team AB", -3.0],
+    "First Round - Game 15": ["Team AC", "Team AD", -3.5],
+    "First Round - Game 16": ["Team AE", "Team AF", -4.0],
+    "First Round - Game 17": ["Team AG", "Team AH", -4.5],
+    "First Round - Game 18": ["Team AI", "Team AJ", -5.0],
+    "First Round - Game 19": ["Team AK", "Team AL", -5.5],
+    "First Round - Game 20": ["Team AM", "Team AN", -6.0],
+    "First Round - Game 21": ["Team AO", "Team AP", -6.5],
+    "First Round - Game 22": ["Team AQ", "Team AR", -7.0],
+    "First Round - Game 23": ["Team AS", "Team AT", -7.5],
+    "First Round - Game 24": ["Team AU", "Team AV", -8.0],
+    "First Round - Game 25": ["Team AW", "Team AX", -8.5],
+    "First Round - Game 26": ["Team AY", "Team AZ", -9.0],
+    "First Round - Game 27": ["Team BA", "Team BB", -9.5],
+    "First Round - Game 28": ["Team BC", "Team BD", -10.0],
+    "First Round - Game 29": ["Team BE", "Team BF", -10.5],
+    "First Round - Game 30": ["Team BG", "Team BH", -11.0],
+    "First Round - Game 31": ["Team BI", "Team BJ", -11.5],
+    "First Round - Game 32": ["Team BK", "Team BL", -12.0]
+  }
+}
